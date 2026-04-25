@@ -43,12 +43,6 @@ I work at the intersection of **Data Engineering** and **Business Intelligence**
 
 ---
 
-### 📈 GitHub Stats
-
-![João Luiz's GitHub stats](https://github-readme-stats.vercel.app/api?username=JL200&show_icons=true&theme=default&hide_border=true&count_private=true)
-
----
-
 ### 🎓 Background
 
 - 🎓 B.Sc. Electrical Engineering — Universidade Federal do Ceará (UFC)
